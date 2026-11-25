@@ -1,0 +1,1 @@
+Early Draft. LLM Generated, Human Reviewed, some design decisions have drifted since inception. Will need to be updated when I can get to it.
